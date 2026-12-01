@@ -33,7 +33,7 @@ in `HskAgentVault`. Conversational UI via Telegram. Full design: [DESIGN.md](DES
     (`0x304636da90e518402a13a3029e533b13c72d488a9049dc5f4a946b5167d2f75a`);
     the agent arbed it back toward the peg (pool $0.0949 → ~$0.0888 after 6 sells).
     On-chain `tradeCount` = 6, NAV = 1,689 (verified 1 Dec 2026). `agent/state.json` holds all 6 trades.
-- **Demo video**: `video/hsk-agent-demo.mp4` (56s, English) — YouTube link: TBD (upload pending, see SUBMISSION-STATUS.md).
+- **Demo video**: `video/hsk-agent-demo.mp4` (58s, English) — YouTube link: TBD (upload pending, see SUBMISSION-STATUS.md).
 - **Budget**: faucet sent 0.1 tHSK (advertised 1 HSK/24h, actually 0.1; claim tx
   `0x61e9de06373e475403faaef8ce24d7f12048d16f063595cec7abb0b0d277984a`).
   Spent ~0.095 tHSK (deploys ~0.009, seed 0.07, vault fund 0.01, gas ~0.006).
@@ -49,7 +49,7 @@ in `HskAgentVault`. Conversational UI via Telegram. Full design: [DESIGN.md](DES
 ## Still to do
 
 - Telegram bot token (needs Sandi via BotFather — see SUBMISSION-STATUS.md) — `bot.ts` is ready, token unset.
-- Demo video (56s, English) built 1 Dec 2026 — YouTube upload + Submit Build before **3 Dec 11:00 WIB**.
+- Demo video (58s, English) built 1 Dec 2026 — YouTube upload + Submit Build before **3 Dec 11:00 WIB**.
 - Mainnet deploy (gas ~$0.01–0.08) needs CEX-bought HSK + bridge — decide with Sandi. NOTE: the hackathon rules say projects without a mainnet deployment automatically lose demo eligibility, so this entry is testnet-only unless Sandi decides to fund mainnet.
 
 ## Quickstart (after the faucet claim)
