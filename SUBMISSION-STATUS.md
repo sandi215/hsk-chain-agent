@@ -10,7 +10,7 @@ Hackathon: https://dorahacks.io/hackathon/hskchainseoul/detail
 |---|------|--------|
 | 1 | Re-verify state (tests + on-chain) | ✅ DONE 1 Dec 08:21 WIB |
 | 2 | Telegram bot | ⏸️ BLOCKED — needs Sandi via BotFather (see below). Does NOT block submit. |
-| 3 | Demo video (56s, English) | ✅ BUILT 1 Dec — `video/hsk-agent-demo.mp4`. YouTube upload PENDING (browser step). |
+| 3 | Demo video (58s, English) | ✅ BUILT 1 Dec — `video/hsk-agent-demo.mp4`. YouTube upload PENDING (browser step). |
 | 4 | GitHub repo public | ✅ DONE — https://github.com/sandi215/hsk-chain-agent (created 23 Nov). 1 Dec updates uploaded via Contents API (README, LICENSE, SUBMISSION-STATUS.md, agent/state.json). |
 | 5 | Submit Build on DoraHacks | ⏳ PENDING — browser step (needs DoraHacks OTP from Gmail). |
 
@@ -31,7 +31,7 @@ Hackathon: https://dorahacks.io/hackathon/hskchainseoul/detail
 
 ## Demo video
 
-- File: `video/hsk-agent-demo.mp4` (56s, 1280×720, English narration via Piper en_US-lessac-medium)
+- File: `video/hsk-agent-demo.mp4` (58s, 1280×720, English narration via Piper en_US-lessac-medium)
 - Scenes: title → strategy (pool $0.090788 vs ref $0.079909, +1361bps → SELL) → 2 live trades with tx hashes → on-chain risk limits + tests → end card with repo link
 - YouTube link: **TBD — upload pending (browser step, cloud Env 1 + file attach, proven pattern)**
 - Suggested title: "HSK Agent — AI Agent Trading on HSK Chain | HSK Chain Horizon Hackathon"
