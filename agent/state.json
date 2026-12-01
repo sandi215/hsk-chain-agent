@@ -1,0 +1,79 @@
+{
+  "updatedAt": "2026-12-01T01:22:39.123Z",
+  "poolPrice6": "89775",
+  "refPrice6": "79915",
+  "deviationBps": 1233,
+  "nav6": "1698",
+  "vaultWhsk": "8168404096755777",
+  "vaultMusdc": "965",
+  "paused": false,
+  "tradeCount": "5",
+  "lastDecision": "sell 367585630743525",
+  "lastTradeAtMs": 1796088159123,
+  "params": {
+    "deviationThresholdBps": 150,
+    "maxTradeBps": 200,
+    "maxSlippageBps": 100,
+    "maxPoolShareBps": 100,
+    "gapCloseBps": 5000,
+    "cooldownMs": 60000,
+    "minBuyAmount": 10,
+    "minSellAmount": 10000000000000
+  },
+  "trades": [
+    {
+      "at": "2026-11-22T17:51:08.667Z",
+      "action": "sell",
+      "amountIn": "358271865121180",
+      "txHash": "0xd7e5d756731754634499fbc7ba4dd876fc86c6c43ea523d4cb973e0f31b668e6",
+      "poolPrice6": "94900",
+      "refPrice6": "80390",
+      "nav6": "1749"
+    },
+    {
+      "at": "2026-11-22T17:52:14.852Z",
+      "action": "sell",
+      "amountIn": "362230058702577",
+      "txHash": "0x4c718a33405431c677615051b6d4d325ed2d8925284586730bf012813f0ebaca",
+      "poolPrice6": "93863",
+      "refPrice6": "80359",
+      "nav6": "1738"
+    },
+    {
+      "at": "2026-11-22T17:55:23.261Z",
+      "action": "sell",
+      "amountIn": "366253016201309",
+      "txHash": "0x2d75bd96627b39d4ae4c89c94f9ec96a65305a2962171d8bfb40eb0a0e14afa9",
+      "poolPrice6": "92832",
+      "refPrice6": "80418",
+      "nav6": "1727"
+    },
+    {
+      "at": "2026-11-22T17:56:29.274Z",
+      "action": "sell",
+      "amountIn": "370342130774341",
+      "txHash": "0x007781f398c9cf47b59524451237d12b13baf3bc0c9df53761d7b39982c4ccca",
+      "poolPrice6": "91807",
+      "refPrice6": "80397",
+      "nav6": "1717"
+    },
+    {
+      "at": "2026-12-01T01:21:28.675Z",
+      "action": "sell",
+      "amountIn": "374498832444816",
+      "txHash": "0x31dd0558bcb290c2b07b65a08709b8a7cdbef6993e9ec0526b830312efa5d086",
+      "poolPrice6": "90788",
+      "refPrice6": "79909",
+      "nav6": "1707"
+    },
+    {
+      "at": "2026-12-01T01:22:39.123Z",
+      "action": "sell",
+      "amountIn": "367585630743525",
+      "txHash": "0xa92fc549065b87287b938633b958b0789467b1a30f17ebdf7fa86b3a70fe1ed9",
+      "poolPrice6": "89775",
+      "refPrice6": "79915",
+      "nav6": "1698"
+    }
+  ]
+}
