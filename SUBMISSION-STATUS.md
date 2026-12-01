@@ -33,7 +33,7 @@ Hackathon: https://dorahacks.io/hackathon/hskchainseoul/detail
 
 - File: `video/hsk-agent-demo.mp4` (58s, 1280×720, English narration via Piper en_US-lessac-medium)
 - Scenes: title → strategy (pool $0.090788 vs ref $0.079909, +1361bps → SELL) → 2 live trades with tx hashes → on-chain risk limits + tests → end card with repo link
-- YouTube link: **TBD — upload pending (browser step, cloud Env 1 + file attach, proven pattern)**
+- YouTube link: **https://youtu.be/iDAGOfH-gXo — LIVE Public 1 Des 08:32 WIB**
 - Suggested title: "HSK Agent — AI Agent Trading on HSK Chain | HSK Chain Horizon Hackathon"
 - Suggested description: "Autonomous AI trading agent for Track 1 of the HSK Chain Horizon Hackathon. Reference-peg mean reversion on a WHSK–mUSDC pool, with on-chain risk limits in HskAgentVault. 6 live trades on HSK testnet. Code: https://github.com/sandi215/hsk-chain-agent"
 
